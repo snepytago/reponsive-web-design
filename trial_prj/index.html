@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chief LA UI</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+    <div class="app">
+        <!-- nền hình học -->
+        <div class="bg-shape s1"></div>
+        <div class="bg-shape s2"></div>
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <div class="brand">Chief LA</div>
+
+            <nav class="nav">
+                <a href="#">Home</a>
+                <a href="#">About us</a>
+                <a href="#">Services</a>
+                <a href="#">Contact Us</a>
+            </nav>
+
+            <div class="top-right">
+                <div class="icon-bell">🔔</div>
+
+                <div class="user">
+                    <div class="avatar"></div>
+                    <div class="user-info">
+                        <div class="user-name">Kunle Ajayi</div>
+                        <button class="btn-outline">Reviews &amp; Feedback</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- BODY -->
+        <div class="layout">
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+                <a class="side-item active" href="#"><span>🏠</span> Dashboard</a>
+                <a class="side-item" href="#"><span>💳</span> Transaction</a>
+                <a class="side-item" href="#"><span>🔔</span> Notifications</a>
+                <a class="side-item" href="#"><span>🛟</span> Support</a>
+                <a class="side-item" href="#"><span>⚙️</span> settings</a>
+
+                <div class="side-spacer"></div>
+                <a class="side-item logout" href="#"><span>↩</span> Log out</a>
+            </aside>
+
+            <!-- MAIN -->
+            <main class="main">
+                <h2 class="title">Dashboard</h2>
+
+                <!-- nút nhỏ -->
+                <div class="quick-row">
+                    <button class="chip">Loans Available</button>
+                    <button class="chip">Repayment Options</button>
+                    <button class="chip">percentage Calculator</button>
+                </div>
+
+                <!-- khối giữa: 2 card lớn + panel -->
+                <div class="content-grid">
+                    <div class="big-card">REQUEST LOAN</div>
+                    <div class="big-card">CHOOSE A<br />REPAYMENT<br />PLAN</div>
+
+                    <section class="panel">
+                        <div class="panel-title">Latest Update</div>
+                        <div class="panel-body">
+                            <p>Lorem ipsum dolor sit amet consectetur…</p>
+                            <p>…</p>
+                            <p>…</p>
+                            <p>…</p>
+                        </div>
+                    </section>
+
+                    <button class="status-btn">Loan application status</button>
+
+                    <div class="chat">
+                        <div class="chat-text">Chat Now</div>
+                        <div class="chat-bubble">💬</div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+
+</html>
